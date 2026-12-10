@@ -1424,7 +1424,10 @@ html{overflow-x:clip}img,video,svg{max-width:100%}img{height:auto}*{box-sizing:b
   }
 </style>
 <style>
-  @media(min-width:761px) { #services .session-two-steps { grid-template-columns:repeat(2,minmax(0,1fr)) !important; } }
+  #services .session-topics { margin:0; padding-inline-start:1.4em; list-style:disc; color:var(--cream); text-align:left; }
+  #services .session-topics li { padding-inline-start:.2em; }
+  #services .session-topics li + li { margin-top:8px; }
+  #services .session-topics li::marker { color:var(--gold); }
 </style>
 </head><body>
 <header class="hero" id="top" tabindex="-1"><a href="#services" class="skip-to-service">跳至服務方案</a><nav class="wrap nav" aria-label="網站導覽"><a class="brand" href="#top"><img alt="微光前行 Logo" src="images/website-image-02.jpg" width="180" height="180"></a><button type="button" class="preview-menu" aria-controls="section-links" aria-expanded="false">選單</button><div class="preview-nav-links" id="section-links"><a href="#about">關於雪倫</a><a href="#approach">陪伴理念</a><a href="#services">首次會談</a><a href="#longterm">180 天計畫</a><a href="#reviews">學員回饋</a><a href="#methods">陪伴方式</a><a href="#faq">常見問題</a></div><a class="preview-nav-reserve" href="#services">了解首次會談</a></nav><div class="wrap hero-content"><h1>人生不只一種版本，<br><span class="glow">你有選擇的自由</span></h1><p class="hero-position">以自我覺察為核心，整合認知、身心與行動的一對一深度陪伴</p><p class="hero-outcome"></p><div class="hero-buttons"><a href="#services" class="preview-hero-link">了解首次會談<span aria-hidden="true">↓</span></a></div></div></header>
@@ -1467,10 +1470,10 @@ document.querySelectorAll('#pain .pain-check-control').forEach(label => {
       </ul>
     </div>
     <div class="preview-service-layout">
-      <ol class="preview-steps session-two-steps" aria-label="首次會談流程" role="list">
-        <li><span class="preview-step-number" aria-hidden="true">1</span><strong>釐清當下最大的卡點，制定適合自己的可行行動</strong></li>
-        <li><span class="preview-step-number" aria-hidden="true">2</span><strong>看見隱藏在卡點之下的心魔與情緒訊號</strong></li>
-      </ol>
+      <ul class="session-topics" aria-label="首次會談內容">
+        <li>釐清當下最大的卡點，制定適合自己的可行行動</li>
+        <li>看見隱藏在卡點之下的心魔與情緒訊號</li>
+      </ul>
       <div class="preview-decision">
         <div class="session-reserve-price"><span class="session-reserve-label">首次會談（60min）</span><div><small>NT$</small><strong>3,200</strong></div></div>
         <div class="session-reserve-details"><span>✦ 線上／實體（台北）</span><span>✦ 本季名額開放5位</span></div>

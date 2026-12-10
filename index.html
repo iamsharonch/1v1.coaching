@@ -1426,7 +1426,9 @@ html{overflow-x:clip}img,video,svg{max-width:100%}img{height:auto}*{box-sizing:b
 <style>
   #services .session-booking-card { width:min(100%, 560px); margin:24px auto 0; }
   #services .session-booking-card { text-align:center; }
-  #services .session-topics { margin:16px 0; padding:0; list-style:disc inside; color:#24434d; text-align:center; }
+  #services .session-booking-card .session-reserve-price { text-align:center !important; justify-items:center; border:0; margin:0; padding:0; }
+  #services .session-booking-card .session-reserve-price > div { justify-content:center; }
+  #services .session-topics { margin:0 0 12px; padding:0; list-style:disc inside; color:#24434d; text-align:center; }
   #services .session-topics li + li { margin-top:8px; }
   #services .session-topics li::marker { color:#826634; }
 </style>
@@ -1471,15 +1473,13 @@ document.querySelectorAll('#pain .pain-check-control').forEach(label => {
       </ul>
     </div>
     <div class="preview-decision session-booking-card">
-        <div class="session-reserve-price"><span class="session-reserve-label">首次會談（60min）</span><div><small>NT$</small><strong>3,200</strong></div></div>
-        <div class="session-reserve-details"><span>✦ 線上／實體（台北）</span><span>✦ 本季名額開放5位</span></div>
-        <ul class="session-topics" aria-label="首次會談內容">
+      <ul class="session-topics" aria-label="首次會談內容">
         <li>釐清當下最大的卡點，制定適合自己的可行行動</li>
         <li>看見隱藏在卡點之下的心魔與情緒訊號</li>
       </ul>
-
-        <a class="preview-decision-cta" href="https://tally.so/r/RGNLkJ">填寫首次會談報名表 ↗</a>
-      </div>
+      <div class="session-reserve-price"><span class="session-reserve-label">首次會談（60min）</span><div><small>NT$</small><strong>3,200</strong></div></div>
+      <a class="preview-decision-cta" href="https://tally.so/r/RGNLkJ">填寫首次會談報名表 ↗</a>
+    </div>
   </div>
 </section>
 <section class="section longterm-section" id="longterm"><div class="wrap"><article class="longterm-card longterm-v85"><div class="longterm-top longterm-layout-v85"><div class="longterm-copy"><div class="longterm-emblem" aria-hidden="true"><span class="longterm-facets"><span class="longterm-facet-light"></span></span><span class="longterm-emblem-number">180</span><span class="longterm-emblem-caption">180 DAYS TOGETHER</span></div><div class="longterm-introduction"><h2>180天深度陪伴計畫</h2><p class="longterm-intro"><strong>適合下定決心想改變的你，透過每月一次的深度會談和 ACA 引導工具，讓「改變」這件事實際發生在生活中，活出嚮往的理想生活＆更自信的自己！</strong></p>

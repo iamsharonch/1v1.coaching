@@ -1366,12 +1366,19 @@ html{overflow-x:clip}img,video,svg{max-width:100%}img{height:auto}*{box-sizing:b
 }
 </style>
 <style>
-  #services .session-fit { max-width: 760px; margin: 20px auto 24px; }
-  #services .session-fit h3 { margin: 0 0 10px; font-size: 19px; text-align: center; }
+  #services .session-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+  #services .session-process > h3 { margin: 0 0 16px; }
+  #services .session-fit { max-width: 640px; margin: 28px auto 0; }
+  #services .session-fit h3 { margin: 0 0 10px; font-size: 18px; text-align: center; }
   #services .session-fit-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+    gap: 6px 16px;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -1379,20 +1386,18 @@ html{overflow-x:clip}img,video,svg{max-width:100%}img{height:auto}*{box-sizing:b
   #services .session-fit-list li {
     display: flex;
     align-items: baseline;
-    gap: 8px;
-    padding: 9px 12px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    background: rgba(255, 255, 255, .045);
+    gap: 6px;
     color: #d7e4df;
-    font-size: 15px;
-    line-height: 1.55;
+    font-size: 14px;
+    line-height: 1.6;
     text-align: left;
+    overflow-wrap: anywhere;
   }
-  #services .session-fit-list span { color: var(--gold); }
-  @media (max-width: 600px) {
-    #services .session-fit-list { gap: 6px; }
-    #services .session-fit-list li { gap: 5px; padding: 7px 8px; font-size: 14px; overflow-wrap: anywhere; }
+  #services .session-fit-list span { flex: none; color: var(--gold); }
+  @media (min-width: 801px) {
+    #services .session-overview { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-areas: "process booking"; align-items: center; }
+    #services .session-process { grid-area: process; }
+    #services .session-overview > .preview-decision { grid-area: booking; }
   }
 </style>
 <style>
@@ -1446,30 +1451,31 @@ document.querySelectorAll('#pain .pain-check-control').forEach(label => {
 </section><section class="section integrated-methods" id="methods" tabindex="-1"><div class="wrap"><div class="integrated-split"><div class="integrated-image"><img alt="兩張米色扶手椅與溫暖燈光，象徵一對一陪伴" loading="lazy" src="images/two-chairs-conversation-v6.webp" width="605" height="292" decoding="async"></div><div class="integrated-copy"><div class="eyebrow">HOW WE EXPLORE</div><h2>Sharon 會如何陪伴你？</h2><p>以認知覺察（AWARENESS）、身心連結（CONNECTION）、生活實踐（ACTION）三大框架為核心，依照每個人的探索需求、當下狀態與接受程度，彈性運用不同的引導方式。</p></div></div><div class="approach-grid"><details class="approach-card approach-expand" name="approach-exclusive"><summary><span class="approach-symbol">◎</span><span class="approach-index">AWARENESS</span><h3>認知覺察</h3><span aria-hidden="true" class="approach-plus">＋</span></summary><div class="approach-detail"><div class="approach-method method-mini-card"><h4>教練對話</h4><p>不同於一般的聊天或給予建議，而是透過有脈絡的專業提問、深度傾聽與開放式探索，陪你釐清正在經歷的議題、啟發不同角度的思考，找出當前困擾的核心。</p></div><div class="approach-method method-mini-card"><h4>引導式書寫</h4><p>依照探索主題設計書寫模板，讓你透過寫字展開更深入的自我對話。例如：事實與觀點表格、情緒日記、事件回溯表等。</p></div></div></details><details class="approach-card approach-expand" name="approach-exclusive"><summary><span class="approach-symbol">◌</span><span class="approach-index">CONNECTION</span><h3>身心連結</h3><span aria-hidden="true" class="approach-plus">＋</span></summary><div class="approach-detail"><div class="approach-method method-mini-card"><h4>呼吸與身體掃描</h4><p>透過呼吸練習與循序漸進的身體掃描，將注意力帶回當下，觀察身體不同部位的緊繃、放鬆與細微變化，練習辨認身體感受與情緒之間的連結。</p></div><div class="approach-method method-mini-card reiki-method"><div class="reiki-heading"><h4>脈輪掃描與臼井靈氣</h4><a class="reiki-review-link" href="https://www.instagram.com/stories/highlights/18065759459770447/" rel="noopener noreferrer" target="_blank">客戶回饋 ↗</a></div><div class="reiki-body"><p>臼井靈氣（Usui Reiki）是一種源自日本的能量療癒方式，建立在萬物皆有能量與振動的理念之上。透過雙手輕觸或懸空的方式，協助身心放鬆、感受內在的平衡與和諧，並結合脈輪掃描，作為探索內在狀態與人生課題的輔助工具。</p><ul class="reiki-notes" role="list"><li><span aria-hidden="true">✦</span><span>Sharon 會視個人意願與當下狀態，彈性安排，引導你放慢步調，重新感受身體、情緒與內在的聲音。</span></li><li><span aria-hidden="true">✦</span><span>靈氣體驗不涉及宗教信仰，無需具備任何特定信仰即可參與。</span></li><li><span aria-hidden="true">✦</span><span>參與180天深度陪伴計畫者，可免費體驗一次完整的靈氣療癒。</span></li></ul></div></div></div></details><details class="approach-card approach-expand" name="approach-exclusive"><summary><span class="approach-symbol">↗</span><span class="approach-index">ACTION</span><h3>生活實踐</h3><span aria-hidden="true" class="approach-plus">＋</span></summary><div class="approach-detail"><div class="approach-method method-mini-card"><h4>具體目標與行動規劃</h4><p>一起整理最想優先改變的事情，將方向拆解成清楚、可執行的下一步。</p></div><div class="approach-method method-mini-card"><h4>生活實踐與回顧</h4><p>把行動帶回日常生活，觀察實際嘗試後的感受與結果，再依照自己的節奏調整。</p></div></div></details></div></div></section>
 <section class="section" id="services" tabindex="-1" aria-labelledby="consultation-title">
   <div class="wrap">
-    <div class="eyebrow">FIRST SESSION · 60 MINUTES</div>
     <h2 id="consultation-title">一對一首次會談（60min）</h2>
-    <div class="session-fit">
-      <h3>誰適合預約？</h3>
-      <ul class="session-fit-list" role="list">
-        <li><span aria-hidden="true">✧</span>正在創業，想更堅定走下去的你</li>
-        <li><span aria-hidden="true">✧</span>正在轉職，想更有信心地走過這段過渡期的你</li>
-        <li><span aria-hidden="true">✧</span>已有自我覺察基礎，想更深入理解自己的你</li>
-        <li><span aria-hidden="true">✧</span>想穩定且持續地維持自我探索習慣的你</li>
-      </ul>
-    </div>
-    <h3>會談怎麼進行？</h3>
-    <div class="preview-service-layout">
-      <ol class="preview-steps" aria-label="首次會談流程" role="list">
-        <li><span class="preview-step-number" aria-hidden="true">1</span><strong>啟動身心覺察</strong></li>
-        <li><span class="preview-step-number" aria-hidden="true">2</span><strong>聚焦卡點、梳理思緒</strong></li>
-        <li><span class="preview-step-number" aria-hidden="true">3</span><strong>看見影響你的限制與慣性</strong></li>
-        <li><span class="preview-step-number" aria-hidden="true">4</span><strong>整合洞察、制定下一步行動</strong></li>
-      </ol>
+    <div class="session-overview">
       <div class="preview-decision">
         <div class="session-reserve-price"><span class="session-reserve-label">首次會談（60min）</span><div><small>NT$</small><strong>3,200</strong></div></div>
         <div class="session-reserve-details"><span>✦ 線上／實體（台北）</span><span>✦ 本季名額開放5位</span></div>
         <a class="preview-decision-cta" href="https://tally.so/r/RGNLkJ">填寫首次會談報名表 ↗</a>
       </div>
+      <div class="session-process">
+        <h3>會談怎麼進行？</h3>
+        <ol class="preview-steps" aria-label="首次會談流程" role="list">
+        <li><span class="preview-step-number" aria-hidden="true">1</span><strong>啟動身心覺察</strong></li>
+        <li><span class="preview-step-number" aria-hidden="true">2</span><strong>聚焦卡點、梳理思緒</strong></li>
+        <li><span class="preview-step-number" aria-hidden="true">3</span><strong>看見影響你的限制與慣性</strong></li>
+        <li><span class="preview-step-number" aria-hidden="true">4</span><strong>整合洞察、制定下一步行動</strong></li>
+      </ol>
+      </div>
+    </div>
+    <div class="session-fit">
+      <h3>誰適合預約？</h3>
+      <ul class="session-fit-list" role="list">
+        <li><span aria-hidden="true">✧</span>創業中，想走得更堅定</li>
+        <li><span aria-hidden="true">✧</span>轉職中，想更有信心</li>
+        <li><span aria-hidden="true">✧</span>已有覺察基礎，想更了解自己</li>
+        <li><span aria-hidden="true">✧</span>想養成穩定的自我探索習慣</li>
+      </ul>
     </div>
   </div>
 </section>

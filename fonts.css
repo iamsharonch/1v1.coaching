@@ -1,0 +1,35 @@
+
+@font-face {
+  font-family:'金萱體';
+  src:url('jinxuan-7-web.woff') format('woff');
+  font-style:normal;
+  font-weight:100 900;
+  font-display:swap;
+}
+:root { --sans:'金萱體','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif; --original-sans:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif; }
+body,.original-area { font-family:var(--sans); }
+.original-area button,.original-area input,.original-area select,.original-area textarea { font-family:var(--sans)!important; }
+/* Heading typography uses the uploaded ZevHei font family. */
+h3,.label,.kind,.story-title,.original-area .eyebrow,.faq summary,.credentials summary,.method-card summary {font-family:var(--original-sans);}
+h1,h2,.situation h3,.service h3,.journey h3,.method-card h3,.about h3,.original-area h2,.original-area h3 {font-family:var(--serif);}
+
+@font-face {
+  font-family:'宙黑體';
+  src:url('zevhei-regular-web.woff') format('woff');
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+@font-face {
+  font-family:'宙黑體';
+  src:url('zevhei-bold-web.woff') format('woff');
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+}
+:root { --heading:'宙黑體','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif; }
+h1,h2,h3,h4,h5,h6,.brand,.label,.kind,.story-title,.original-area .eyebrow,
+.original-area h1,.original-area h2,.original-area h3,.original-area h4,.original-area .story-title,
+.faq summary,.credentials summary,.method-card summary{
+  font-family:var(--heading)!important;
+}
